@@ -14,6 +14,7 @@ int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
 	GameManager* gameManager = new GameManager();
 
 	// ゲーム実行
+
 	gameManager->Run();
 
 	// 解放
